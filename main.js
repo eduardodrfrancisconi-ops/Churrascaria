@@ -36,16 +36,19 @@ document.getElementById('Bbackup').addEventListener('click', () => {
         totalVendas: {},
         lucroTotais: {}
     }
+    //limpar localStorage
+    backupCompleto.totalVendas = backupCompleto.totalVendas || {}
+    backupCompleto.lucroTotais = backupCompleto.lucroTotais || {}
     //preencher totais{} para backup
     entregues.forEach(function(a) {
         (a.itens || []).forEach(function(i) {
-            if (!backupCompleto.totais[i.tipo]) backupCompleto.totais[i.tipo] = 0
-            backupCompleto.totais[i.tipo] += Number(i.qtd) || 0
+            if (!backupCompleto.totalVendas[i.tipo]) backupCompleto.totalVendas[i.tipo] = 0
+            backupCompleto.totalVendas[i.tipo] += Number(i.qtd) || 0
         })
     })
     //preencher lTotais{} p backup
-    for(let tipo in backupCompleto.totais) {
-        let qtd = backupCompleto.totais[tipo]
+    for(let tipo in backupCompleto.totalVendas) {
+        let qtd = backupCompleto.totalVendas[tipo]
         let lucro =  dados.precoVenda[tipo] * qtd - dados.preco[tipo]
         backupCompleto.lucroTotais[tipo] = lucro
     }
