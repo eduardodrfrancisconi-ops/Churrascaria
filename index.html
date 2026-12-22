@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo de Exercício</title>
+    <link rel="stylesheet" href="css/frangos.css">
+</head>
+<body>
+    <header>
+        <h1>Vendas de Carnes<h1>
+    </header>
+    <section>
+        <p>Estoque de carnes </p>
+        
+        <select name="tipoEstoque" id="tipoEstoque">
+            <option value="">Qual produto?</option>
+        </select>
+        <input id="qtdEstoque" name="qtdEstoque" type="number" placeholder="Qual o Estoque?">
+        <br>
+        <button id="BdefinirEstoque">Definir</button>
+        <br>
+        <ul id="listaEstoque"></ul> <br>
+
+        <p>Preço Total Compra</p>
+        <select name="sCompra" id="sCompra">
+            <option value="">Qual o produto?</option>
+        </select>
+        <input id="valorCompra" name="valorCompra" type="number" placeholder="Valor da Compra:"> <br>
+        <button id="Bcompra">Definir</button> <br>
+        <ul id="listaCompra"></ul> <br>
+
+        <p>Preço Venda</p>
+        <select name="sVenda" id="sVenda"></select>
+        <input id="valorVenda" name="valorVenda" type="number" placeholder="Valor da Venda:">
+        <br>
+        <button id="Bvenda">Definir</button> <br>
+        <ul id="listaVenda"></ul>
+        <br>
+        <br>
+        <p>Pedidos</p>
+        <div>
+            <input type="text" id="nome" name="nome" placeholder="Nome">
+            <br>
+            <select name="tipoPedido" id="tipoPedido"></select> <button id="excluirTipo">Escluir do Carrinho</button>
+            <br>
+            <input type="number" id="pedido" name="pedido" placeholder="Pedido">
+            <br>
+            <button id="BadicionarItem">Montar Pedido</button>
+            <br> <br>
+            <ul id="listaItens"></ul>
+            <br><br>
+            <input type="tel" id="telefone" name="telefone" placeholder="(99) 99999-9999" maxlength="15">
+            <br>
+            <select name="pagamento" id="pagamento">
+                <option value="">Forma de Pagamento</option>
+                <option value="Cartão">Cartão</option>
+                <option value="Dinheiro">Dinheiro</option>
+                <option value="Pix">Pix</option>
+            </select>
+            <br>
+            <button id="Badicionar">Adicionar Cliente</button>
+            <br>
+            <br>
+            <select name="slista" id="slista" size="6">
+
+            </select>
+            <br>
+            <br>
+            <button id="Bselecionar">Selecionar Pedido</button>
+            <span> => </span>
+            <button id="Balterar">Alterar Pedido</button>
+            <span> ou </span>
+            <button id="Bexcluir">Excluir Pedido</button>
+            <span> ou </span>
+            <button id="Bentregue">Entregue</button>
+            <br>
+            <br>
+            <p>Pedidos Entregues</p> <br>
+            <select name="entregue" id="entregue">
+                <option value="">Entregues</option>
+            </select> <br>
+            <p><strong>Total de vendas</strong></p>
+            <div id="totaisVendas"></div>
+            <br> <br>
+            <button id="Bbackup">Baixar backup</button> 
+            <button id="Brestaurar">Restaurar backup</button>
+            <input type="file" id="arquivoBackup" accept=".json" hidden>
+        </div>
+        
+    </section>
+    <footer>
+        <p>&copy; EC</p>
+    </footer>
+    <script type="module" src="main.js"></script>
+</body>
+</html> 
